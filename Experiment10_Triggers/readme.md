@@ -1,5 +1,5 @@
 # Experiment 10: PL/SQL – Triggers
-# name :R S Kansihka
+# name :R S Kanishka
 # reg.no:212225230128
 
 ## AIM
