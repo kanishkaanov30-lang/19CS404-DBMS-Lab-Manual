@@ -1,4 +1,4 @@
-<img width="493" height="257" alt="image" src="https://github.com/user-attachments/assets/3543e1f6-7740-4d11-b149-a80d4a7d858d" /># Experiment 5: Subqueries and Views
+
 # Name: R S Kanishka
 # Reg No: 212225230128
 ## AIM
